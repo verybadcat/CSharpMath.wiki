@@ -9,7 +9,7 @@ CSharpMath.Rendering | .NET Standard 1.3 class library | CSharpMath, Typography 
 CSharpMath.SkiaSharp | .NET Standard 1.3 class library | CSharpMath.Rendering, SkiaSharp | The platform project which provides the SkiaSharp front end. | 0.1.0
 CSharpMath.Forms | .NET Standard 2.0 class library | CSharpMath.SkiaSharp, SkiaSharp.Views.Forms, Xamarin.Forms | The platform project which provides the Xamarin.Forms front end through SkiaSharp.Views.Forms. | 0.1.0
 CSharpMath.Forms.Example | .NET Standard 2.0 class library | CSharpMath.Forms | The example project which provides a graphical user interface for inputting or selecting predefined LaTeX and displaying in real time. | 0.1.0
-CSharpMath.Forms.Example.iOS | Xamarin.iOS app | CSharpMath.Forms.Example, *(Xamarin.iOS SDK)* | The application project for the iOS version of CSharpMath.Forms.Example.
-CSharpMath.Example.Android | Xamarin.Android app | CSharpMath.Forms.Example, *(Xamarin.Android SDK)* | The application project for the Android version of CSharpMath.Forms.Example.
-CSharpMath.Example.UWP | Universal Windows app | CSharpMath.Forms.Example, *(UWP SDK)* | The application project for the Windows 10 version of CSharpMath.Forms.Example.
+CSharpMath.Forms.Example.iOS | Xamarin.iOS app | CSharpMath.Forms.Example, *(Xamarin.iOS SDK)* | The application project for the iOS version of CSharpMath.Forms.Example. | 0.1.0
+CSharpMath.Example.Android | Xamarin.Android app | CSharpMath.Forms.Example, *(Xamarin.Android SDK)* | The application project for the Android version of CSharpMath.Forms.Example. | 0.1.0
+CSharpMath.Example.UWP | Universal Windows app | CSharpMath.Forms.Example, *(UWP SDK)* | The application project for the Windows 10 version of CSharpMath.Forms.Example. | 0.1.0
 CSharpMath.Utils | .NET Core 2.0 console application | Typography, Newtonsoft.Json, *(.NET Core packages)* | The utility project which contains small but useful tools like source file compilers and test code that cannot be executed in the C# Interactive window of Visual Studio. | 0.1.0
