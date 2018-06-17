@@ -95,7 +95,7 @@ Since version: 0.1.0
 ### FontSize
 Type: `System.Float`
 
-Settable? :heavy_checkmark:
+Settable? :heavy_check_mark:
 
 Default: `20`
 
