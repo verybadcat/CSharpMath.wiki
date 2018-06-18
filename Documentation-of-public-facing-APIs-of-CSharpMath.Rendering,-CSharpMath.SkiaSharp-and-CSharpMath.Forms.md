@@ -89,7 +89,7 @@ Settable? :heavy_check_mark:
 
 Default: `LineStyle.Display`
 
-Commonly you would want to set this to either `LineStyle.Display` or `LineStyle.Text` for display mode or text mode respectively. May be overridden by the `\displaystyle` and `\textstyle` LaTeX commands. You could set this to `LineStyle.Script` or `LineStyle.ScriptScript` to set everything to be scripted (not superscript nor subscript, but rather 'mid'-script, so everything is like extra-small), to find bugs that otherwise would only occur in superscript or subscript context. Thanks in advance for reporting them.
+Commonly you would want to set this to either `LineStyle.Display` or `LineStyle.Text` for display mode or text mode respectively (aka display mode maths and inline mode maths respectively). May be overridden by the `\displaystyle` and `\textstyle` LaTeX commands. You could set this to `LineStyle.Script` or `LineStyle.ScriptScript` to set everything to be scripted (not superscript nor subscript, but rather 'mid'-script, so everything is like extra-small), to find bugs that otherwise would only occur in superscript or subscript context. Thanks in advance for reporting them.
 
 Since version: 0.1.0
 ### FontSize
