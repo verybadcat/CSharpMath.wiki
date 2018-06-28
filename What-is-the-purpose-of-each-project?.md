@@ -1,6 +1,6 @@
 Project | Project type | Derives from | Description | Since version
 --------|--------------|--------------|-------------|---------------
-CSharpMath | .NET Standard 1.3 class library | *(.NET Standard packages)* | The primary base project for CSharpMath. It contains math atom and display atom classes, LaTeX <--> math atoms converters and the typesetter (math atoms --> display atoms converter). It requires a graphics context for drawing the display atoms and a typesetting context for providing font-related information to the typesetter. | 0.0.0
+CSharpMath | .NET Standard 1.1 class library | *(.NET Standard packages)* | The primary base project for CSharpMath. It contains math atom and display atom classes, LaTeX <--> math atoms converters and the typesetter (math atoms --> display atoms converter). It requires a graphics context for drawing the display atoms and a typesetting context for providing font-related information to the typesetter. | 0.0.0
 CSharpMath.Tests | .NET Framework 4.6.1 class library | CSharpMath, XUnit, *(Test SDK packages)* | The test project for testing the converters inside the CSharpMath project. | 0.0.0
 CSharpMath.Apple | Shared project | CSharpMath | The shared project which provides a front end through Apple CoreGraphics APIs. | 0.0.0
 CSharpMath.Ios | Xamarin.iOS class library | CSharpMath.Apple, Newtonsoft.Json, *(Xamarin.iOS SDK)* | The platform project which provides the initial iOS front end through CSharpMath.Apple. | 0.0.0
@@ -12,4 +12,6 @@ CSharpMath.Forms.Example | .NET Standard 2.0 class library | CSharpMath.Forms | 
 CSharpMath.Forms.Example.iOS | Xamarin.iOS app | CSharpMath.Forms.Example, *(Xamarin.iOS SDK)* | The application project for the iOS version of CSharpMath.Forms.Example. | 0.1.0
 CSharpMath.Example.Android | Xamarin.Android app | CSharpMath.Forms.Example, *(Xamarin.Android SDK)* | The application project for the Android version of CSharpMath.Forms.Example. | 0.1.0
 CSharpMath.Example.UWP | Universal Windows app | CSharpMath.Forms.Example, *(UWP SDK)* | The application project for the Windows 10 version of CSharpMath.Forms.Example. | 0.1.0
+CSharpMath.Text | .NET Standard 1.3 class library | CSharpMath.Rendering | A text renderer built on top of the math renderer that is CSharpMath. | 0.1.0
 CSharpMath.Utils | .NET Core 2.0 console application | Typography, Newtonsoft.Json, *(.NET Core packages)* | The utility project which contains small but useful tools like source file compilers and test code that cannot be executed in the C# Interactive window of Visual Studio. | 0.1.0
+CSharpMath.Utils.NuGet | .NET Framework 3.5 WPF application | *(.NET Framework)* | A NuGet spec editor for easier publishing of CSharpMath packages. | 0.1.0
