@@ -1,32 +1,33 @@
 ### Version: 0.1.0
 
 # CSharpMath.Rendering
-Full name: `CSharpMath.Rendering.MathPainter`
+Full name: `CSharpMath.Rendering.MathPainter``2`
 
-Definition:
+Definitions:
 ```cs
-public class MathPainter
+public abstract class Painter<TCanvas, TSource, TColor> : ICanvasPainter<TCanvas, TSource, TColor> where TSource : struct, ISource
+public abstract class MathPainter<TCanvas, TColor> : Painter<TCanvas, MathSource, TColor>
 ```
 
-Color: `CSharpMath.Structures.Color`
+Color: `TColor`
 
 # CSharpMath.SkiaSharp
-Full name: `CSharpMath.SkiaSharp.SkiaMathPainter`
+Full name: `CSharpMath.SkiaSharp.MathPainter`
 
 Definition: 
 ```cs
-public class SkiaMathPainter : MathPainter
+public class MathPainter : MathPainter<SKCanvas, SKColor>, ICanvasPainter<SKCanvas, MathSource, SKColor>
 ```
 
 Color: `SkiaSharp.SKColor`
 
 # CSharpMath.Forms
-Full name: `CSharpMath.Forms.FormsMathView`
+Full name: `CSharpMath.Forms.MathView`
 
 Definition: 
 ```cs
 [XamlCompilation(XamlCompilationOptions.Compile), ContentProperty(nameof(LaTeX))]
-public partial class FormsMathView : SKCanvasView
+public class MathView : BaseView<MathPainter, MathSource>, IPainter<MathSource, Color>
 ```
 
 Color: `Xamarin.Forms.Color`
