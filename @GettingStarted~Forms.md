@@ -49,3 +49,7 @@ You can disable it with the following buttons:
 ![Button 2](@GettingStarted~Forms.7b.png)
 
 ![Result](@GettingStarted~Forms.7c.png)
+
+8. [Discover what you can do](@Introduction.md)
+
+![Showcase](@GettingStarted~Forms.8.png)
