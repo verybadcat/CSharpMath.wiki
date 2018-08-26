@@ -12,6 +12,5 @@
   </ItemGroup>
   <ItemGroup>
     <None Remove=".git" />
-    <None Include="$(MSBuildThisFileDirectory)@GettingStarted~iOS - Copy.md" />
   </ItemGroup>
 </Project>
