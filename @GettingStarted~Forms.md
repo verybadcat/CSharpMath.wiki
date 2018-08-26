@@ -50,6 +50,6 @@ You can disable it with the following buttons:
 
 ![Result](@GettingStarted~Forms.7c.png)
 
-8. [Discover what you can do](@Introduction.md)
+8. [Discover what you can do](@Introduction)
 
 ![Showcase](@GettingStarted~Forms.8.png)
