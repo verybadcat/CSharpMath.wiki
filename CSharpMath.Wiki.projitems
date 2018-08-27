@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <MSBuildAllProjects>$(MSBuildAllProjects);$(MSBuildThisFileFullPath)</MSBuildAllProjects>
     <HasSharedItems>true</HasSharedItems>
@@ -11,7 +11,17 @@
   <ItemGroup>
   </ItemGroup>
   <ItemGroup>
-    <None Remove=".git" />
-    <None Include="$(MSBuildThisFileDirectory)@GettingStarted~iOS - Copy.md" />
+    <None Remove="./.git" />
+    <None Include="$(MSBuildThisFileDirectory)%40GettingStarted~Forms.md" />
+    <None Include="$(MSBuildThisFileDirectory)%40GettingStarted~iOS.md" />
+    <None Include="$(MSBuildThisFileDirectory)%40Introduction.md" />
+    <None Include="$(MSBuildThisFileDirectory)Documentation-of-public-facing-APIs-of-CSharpMath.Rendering,-CSharpMath.SkiaSharp-and-CSharpMath.Forms-MathViews.md" />
+    <None Include="$(MSBuildThisFileDirectory)Easter-egg~Being-a-stargazer-as-usual.....md" />
+    <None Include="$(MSBuildThisFileDirectory)FAQ~What-is-the-purpose-of-each-project？.md" />
+    <None Include="$(MSBuildThisFileDirectory)Home.md" />
+    <None Include="$(MSBuildThisFileDirectory)Note~Further-reading-materials-on-GitHub-project-management.md" />
+    <None Include="$(MSBuildThisFileDirectory)Note~Link-towards-raw-file-of-Documentation-to-be-exported-to-NuGet.md" />
+    <None Include="$(MSBuildThisFileDirectory)_Footer.md" />
+    <None Include="$(MSBuildThisFileDirectory)_SideBar.md" />
   </ItemGroup>
 </Project>
