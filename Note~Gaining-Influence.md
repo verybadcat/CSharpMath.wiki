@@ -1,3 +1,4 @@
+In a complex world where people are overloaded with more information than they can deal with, people fall back on a decision making approach based on generalizations. These generalizations develop because they allow people to usually act in a correct manner with a limited amount of thought and time. However, they can be exploited and effectively turned into weapons by those who know them to influence others to act certain ways.
 # Seven key weapons of influence
 ### Reciprocation
 People generally feel obliged to return favors offered to them. This trait is embodied in all human cultures and is one of the human characteristics that allow us to live as a society. 
@@ -29,5 +30,7 @@ It has also been shown that when information is restricted (such as through cens
 Items are also given a higher value when they were once in high supply but have now become scarce. 
 ### Unity
 The more people identify ourselves with others, the more they are influenced by these others.
+
+These findings are backed up by numerous empirical studies conducted in the fields of psychology, marketing, economics, anthropology and social science. They are especially obvious in many compliance fields such as car sales and door-to-door sales. 
 ###### [Source of first 6](https://en.wikipedia.org/wiki/Influence:_Science_and_Practice#Six_key_weapons_of_influence)
 ###### [Source of last one](https://en.wikipedia.org/wiki/Robert_Cialdini#cite_ref-4)
