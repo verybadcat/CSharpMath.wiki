@@ -1,6 +1,6 @@
 ﻿Getting Started with Xamarin.tvOS
 --------------------------------
-1. Create a Xamarin.tvOS project. Choose a Cocoa App to start.
+1. Create a Xamarin.tvOS project. Choose a Single View App to start.
 
 ![Create](@GettingStarted~tvOS.1.png)
 
