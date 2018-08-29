@@ -5,3 +5,5 @@ How to popularize GitHub repository: https://medium.freecodecamp.org/how-to-get-
 How to promote a GitHub repository: https://hackernoon.com/how-to-promote-your-github-project-1b39a7eee841
 
 6 steps for a popular GitHub repository: https://blog.cwrichardkim.com/how-to-get-hundreds-of-stars-on-your-github-project-345b065e20a2
+
+Understanding contribution activities of Watchers: https://www.researchgate.net/publication/263847951_Understanding_Watchers_on_GitHub
