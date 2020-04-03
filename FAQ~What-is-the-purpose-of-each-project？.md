@@ -1,7 +1,7 @@
 Project | Project type | Derives from | Description | Since version
 --------|--------------|--------------|-------------|---------------
 CSharpMath | .NET Standard 1.1 class library | *(.NET Standard packages)* | The primary base project for CSharpMath. It contains math atom and display atom classes, LaTeX <--> math atoms converters and the typesetter (math atoms --> display atoms converter). It requires a graphics context for drawing the display atoms and a typesetting context for providing font-related information to the typesetter. | 0.0.0
-CSharpMath.Tests | .NET Framework 4.6.1 class library | CSharpMath, XUnit, *(Test SDK packages)* | The test project for testing the converters inside the CSharpMath project. | 0.0.0
+CSharpMath.CoreTests | .NET Framework 4.6.1 class library | CSharpMath, XUnit, *(Test SDK packages)* | The test project for testing the converters inside the CSharpMath project. | 0.0.0
 CSharpMath.Apple | Shared project | CSharpMath | The shared project which provides a front end through Apple CoreGraphics APIs. | 0.0.0
 CSharpMath.Ios | Xamarin.iOS class library | CSharpMath.Apple, Newtonsoft.Json, *(Xamarin.iOS SDK)* | The platform project which provides the initial iOS front end through CSharpMath.Apple. | 0.0.0
 CSharpMath.Ios.Example | Xamarin.iOS app | CSharpMath.Ios | The example project which demonstrates the functionality of CSharpMath.Ios through a math label. | 0.0.0
