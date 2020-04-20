@@ -1,3 +1,5 @@
+A Google custom search for CSharpMath: https://cse.google.com/cse?cx=002684919673264612095:ag0ugeeevzx
+
 ### Reddit
 https://www.reddit.com/r/csharp/comments/87wkfx/are_there_any_c_net_core_libraries_that_can/
 
