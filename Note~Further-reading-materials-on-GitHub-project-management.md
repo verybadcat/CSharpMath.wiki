@@ -7,3 +7,5 @@ How to promote a GitHub repository: https://hackernoon.com/how-to-promote-your-g
 6 steps for a popular GitHub repository: https://blog.cwrichardkim.com/how-to-get-hundreds-of-stars-on-your-github-project-345b065e20a2
 
 Understanding contribution activities of Watchers: https://www.researchgate.net/publication/263847951_Understanding_Watchers_on_GitHub
+
+(No watchers = no contributors, RIP: https://github.com/Testura/Testura.Mutation)
