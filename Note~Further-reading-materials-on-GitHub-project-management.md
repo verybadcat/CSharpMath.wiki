@@ -8,4 +8,4 @@ How to promote a GitHub repository: https://hackernoon.com/how-to-promote-your-g
 
 Understanding contribution activities of Watchers: https://www.researchgate.net/publication/263847951_Understanding_Watchers_on_GitHub
 
-(No watchers = no contributors, RIP: https://github.com/Testura/Testura.Mutation)
+(Only watcher is main maintainer => few contributors, RIP: https://github.com/Testura/Testura.Mutation)
